@@ -7,22 +7,54 @@
     <title>Memory's Desk</title>
 </head>
 <body>
-    <div class="room">
-        <div class="drawer" id="website-drawer"><p>a note for you</p></div>
-        <div class="drawer" id="drawing-drawer"><p>a drawing</p></div>
-        <div class="drawer" id="map-drawer"><p>a special place</p></div>
-        <div class="drawer" id="list-drawer"><p>a list</p></div>
-        <div class="drawer" id="song-drawer"><p>our song</p></div>
+    <div class="container" style="display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 50px;">
+        <span style="font-size: 50px;">Use the arrow keys to move!!</span>
+        <div class="room">
+            <div class="drawer" id="website-drawer"><iframe src="https://alex.johnson7.co.uk" title="My Website"></iframe></div>
+            <div class="drawer" id="drawing-drawer"><a href="https://hackclub.enterprise.slack.com/archives/C09RQFJCJ4U">Hippogriff's Tinkering</a> :3<br />
+                Or <a href="https://hackclub.enterprise.slack.com/archives/C0CPEUY6RQV">Advent</a> to please the orgs. :3</div>
+            <div class="drawer" id="map-drawer"><img src="https://alex.johnson7.co.uk/photos/KitchBench.png" width="340px"></div>
+            <div class="drawer" id="list-drawer" style="font-size: 10px;">
+                <ul>
+                    My closest Friends...
+                    <li><a href="https://freddieyershon.co.uk/">Freddie!!</a></li>
+                    <li>One of my IRL friends.</li>
+                    <li><a href="trulle123.se">Trulle</a></li>
+                    <li>Another of my IRL friends.</li>
+                    <li>The rest of my Hack Club friends.</li>
+                    <li>The rest of my IRL friends.</li>
+                    <ul>
+                        <li>Yes, Hack Club > IRL friends. Ik it's harsh, but yes.</li>
+                    </ul>
+                </ul>
+                <ul>
+                    People I wish I could put in the above list...
+                    <li>Will Kitch.</li>
+                    <li>That one IRL friend (no clue who I'm talking about).</li>
+                    <li>Donald Trump (I don't want to pay tariffs. :3).</li>
+                    <li>Albert Einstein (I need to ask him how to get Donald Trump in the above list...).</li>
+                    <li>Demis Hassabis (I need to find out how to resurrect Albert Einstein).</li>
+                    <li>Bruno Simon (I need to ask if this list is too long to fit in the div or not...).</li>
+                    <li>Myself (I just checked and this is far too long to fit in the div, so I need to convince myself to actually fix it).</li>
+                    <li>Inline CSS (style="font-size: 5px").</li>
+                    <li>A sense of scale (5px is WAY too small).</li>
+                    <li>An even better sense of scale (15px is too big!!).</li>
+                    <li>10 px (seems perfect, especially with this final item for the list).</li>
+                </ul>
+            </div>
+            <div class="drawer" id="song-drawer">
+                <iframe src="https://open.spotify.com/embed/track/5v66VjrhFwSlPqadCrubyb" width="100%" height="152" frameborder="0" allow="autoplay; encrypted-media"></iframe>
+            </div>
 
-        <div class="desk">
-            <div class="object" id="website"></div>
-            <div class="object" id="drawing"></div>
-            <div class="object" id="map"></div>
-            <div class="object" id="list"></div>
-            <div class="object" id="song"></div>
-            <div class="magnifying-glass"></div>
+            <div class="desk">
+                <div class="object" id="website"></div>
+                <div class="object" id="drawing"></div>
+                <div class="object" id="map"></div>
+                <div class="object" id="list"></div>
+                <div class="object" id="song"></div>
+                <div class="magnifying-glass"></div>
+            </div>
         </div>
-    </div>
 
     <script src="script.js"></script>
 </body>
