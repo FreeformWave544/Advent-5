@@ -1,5 +1,6 @@
 const magni = document.querySelector(".magnifying-glass");
 const objects = document.querySelectorAll(".object")
+const room = document.querySelector(".room")
 let x = 0;
 let y = 0;
 
@@ -19,8 +20,16 @@ document.onkeydown = function (event) {
 
     magni.style.left = x - 10 + "px";
     magni.style.top = y - 10 + "px";
+
+    room.className = "room";
     for (object of objects) {
-        if (x === object.offsetLeft && y === object.offsetTop) { object.classList.add("big") }
-        else { object.classList.remove("big") }
+        if (x === object.offsetLeft && y === object.offsetTop) {
+            object.classList.add("big");
+            room.classList.add("open-" + object.id);
+        }
+        else {
+            object.classList.remove("big");
+            room.classList.remove("open-" + object.id);
+        }
     }
 };
